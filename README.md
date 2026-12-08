@@ -1,45 +1,53 @@
 <div align="center">
-  <img src="./assets/avatar-pixel.png" width="144" alt="Avatar pixelado de Pedro">
-  <h1>Olá, eu sou Pedro 👋</h1>
-  <p>Desenvolvimento web, Python e ideias transformadas em projetos.</p>
+  <img src="./assets/avatar-pixel.png" width="120" alt="Pedro Abreu">
+  <h1>Pedro Abreu</h1>
+  <p>
+    Software developer focused on web applications, Python tooling,<br>
+    and computer vision projects.
+  </p>
   <p>
     <a href="https://github.com/pedroabreutech">GitHub</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/pedroabreutech?tab=repositories">Projetos</a>
+    ·
+    <a href="https://github.com/pedroabreutech?tab=repositories">Repositories</a>
   </p>
 </div>
 
 ---
 
-### Sobre mim
+### About
 
-Gosto de criar soluções práticas e aprender construindo. Por aqui você encontra projetos de desenvolvimento web, ferramentas em Python e experimentos com visão computacional.
+I build practical software by learning through shipping. Most of my work sits at the intersection of **web development**, **Python automation**, and **computer vision** — from dashboards and APIs to people-counting systems and interactive tools.
 
-### Tecnologias
+### Tech stack
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
   <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+  <img alt="Vue" src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
 </p>
 
-### Jogo Snake das contribuições
+### Featured projects
 
-A cobrinha percorre meu quadro de contribuições. Cada ponto é uma contribuição! 🟩
+| Project | Description | Stack |
+| --- | --- | --- |
+| [aglo.site](https://github.com/pedroabreutech/aglo.site) | Web application built with a modern TypeScript stack | TypeScript |
+| [SistemaContagemP2P.v2](https://github.com/pedroabreutech/SistemaContagemP2P.v2) | Peer-to-peer counting system | Python |
+| [Visão Computacional](https://github.com/pedroabreutech/Vis-o-Computacional) | Computer vision project for people counting | Python |
+| [crowd-counting](https://github.com/pedroabreutech/crowd-counting) | Crowd counting system with a Streamlit interface | Python |
+| [captcha-fly-bird](https://github.com/pedroabreutech/captcha-fly-bird) | Interactive Flappy Bird–style captcha | JavaScript |
+| [redimensionador-de-imagem](https://github.com/pedroabreutech/redimensionador-de-imagem) | Percentage-based image resizer with Streamlit | Python |
 
-![Animação Snake do quadro de contribuições](https://raw.githubusercontent.com/pedroabreutech/pedroabreutech/output/github-contribution-grid-snake.svg)
+### Currently exploring
 
-### Projetos em destaque
-
-| Projeto | Sobre |
-| --- | --- |
-| [aglo.site](https://github.com/pedroabreutech/aglo.site) | Projeto web em TypeScript |
-| [SistemaContagemP2P.v2](https://github.com/pedroabreutech/SistemaContagemP2P.v2) | Sistema de contagem em Python |
-| [Visão Computacional](https://github.com/pedroabreutech/Vis-o-Computacional) | Projeto de contagem de pessoas |
+- Practical computer vision workflows for counting and monitoring
+- Clean, maintainable web UIs in TypeScript
+- Small Python tools that solve real day-to-day problems
 
 ---
 
 <div align="center">
-  Feito com ☕ e curiosidade.
+  <sub>Open to collaboration and interesting projects.</sub>
 </div>
